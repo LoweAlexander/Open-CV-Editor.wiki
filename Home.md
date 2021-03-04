@@ -13,7 +13,7 @@ Bring an image into the software.  This is the root image to be transformed.
 Save the image with all transformations applied in specified format.  
 
 ### Save Layers
-Save the layer tree to a .JSON file for future use.  The syntax will be as follows:
+Save the layer tree to a `.JSON` file for future use.  The syntax will be as follows:
 ```
 {
     {
@@ -57,10 +57,10 @@ Save the layer tree to a .JSON file for future use.  The syntax will be as follo
     }
 }
 ```
-where for each n, `transformation_n` represents a named functionality in the `openCV_functions.py` module.  Image_1 is the base image and each subsequent image can be specified.  During operation a temporary file LT_temp.JSON will be created and maintained with changes set by user input.  This file can the be saved to a permanent location by the user for future use.
+where for each n, `transformation_n` represents a named functionality in the `openCV_functions.py` module.  Image_1 is the base image and each subsequent image can be specified.  During operation a temporary file `LT_temp.JSON` will be created and maintained with changes set by user input.  This file can the be saved to a permanent location by the user for future use.
 
 ### Load Layers
-Load a .JSON file describing a layer tree and apply this to the current loaded image.
+Load a `.JSON` file describing a layer tree and apply this to the current loaded image.
 
 ***
 
@@ -75,14 +75,14 @@ Load a .JSON file describing a layer tree and apply this to the current loaded i
 
 ### Functionality (`openCV_functionality.py`)
 * openCV functions
-    1. add_ function methods - add references to transformation functions and their order of application within a layer
-    2. order_ function methods - change position of reference to transformation functions within a layer
-    3. remove_ function methods - remove references to transformation functions
+    1. `add_` function methods - add references to transformation functions and their order of application within a layer
+    2. `order_` function methods - change position of reference to transformation functions within a layer
+    3. `remove_` function methods - remove references to transformation functions
 
 ### Layer Tree Interpreter (`JSON_interpret.py`)
-* check LT_temp.JSON for errors
-* attempt to resolve errors in LT_temp.JSON
-* decode LT_temp.JSON into a layer tree
+* check `LT_temp.JSON` for errors
+* attempt to resolve errors in `LT_temp.JSON`
+* decode `LT_temp.JSON` into a layer tree
 
 ### Input and Output (`saveHandler.py`)
 * Load Image - initial loading of image to be edited
@@ -93,17 +93,17 @@ Load a .JSON file describing a layer tree and apply this to the current loaded i
     2. interaction with Windows file system
     3. methods for saving as alternate file formats
     4. added `saved` marker to changelog
-* Save Layer Tree - save the current layer tree to .JSON file
-    1. check for pre-existing .JSON file of same name
+* Save Layer Tree - save the current layer tree to `.JSON` file
+    1. check for pre-existing `.JSON` file of same name
     2. check for changes in change log
     3. interaction with Windows file system
-    4. duplicate and rename LT_temp.JSON to intended save file location
-* Load Layer Tree - load a layer tree .JSON file
+    4. duplicate and rename `LT_temp.JSON` to intended save file location
+* Load Layer Tree - load a layer tree `.JSON` file
     1. interaction with Windows file system
-    2. import .JSON file
+    2. import `.JSON` file
     3. check for errors in .JSON file
-    4. copy imported .JSON file as LT_temp.JSON
-    5. run .JSON interpreter
+    4. copy imported `.JSON` file as `LT_temp.JSON`
+    5. run `.JSON` interpreter
 
 ***
 
